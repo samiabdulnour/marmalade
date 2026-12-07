@@ -1,6 +1,6 @@
 # Marmelade
 
-One-page website for the Marmelade studio: map with parking, the base, 2nd floor plan, photos of the hall, and the price list for services and studio rental with a price calculator.
+One-page website for the Marmelade studio: map with parking, the 2nd floor plan, and the price list for services and studio rental with a price calculator.
 
 Source: Sami's InDesign design (PDF, 1920 × 8000 px).
 
