@@ -25,6 +25,6 @@ and open http://localhost:8000.
 ## Open questions
 
 - The Unit column in the price list is empty. Add units, or remove the column?
-- Contact details (address, phone, email) are missing.
+- Contact: the page has the email and Instagram. Add the address or a phone number?
 - Vabedo licence for web use.
 - Hosting and domain.
