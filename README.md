@@ -26,6 +26,5 @@ and open http://localhost:8000.
 
 - The Unit column in the price list is empty. Add units, or remove the column?
 - Contact: the page has the email, Instagram and address. Add a phone number?
-- The address gives the country as "Czechia" because Vabedo has no Č. Keep it, or use "Czech Republic"?
 - Vabedo licence for web use.
 - Hosting and domain.
