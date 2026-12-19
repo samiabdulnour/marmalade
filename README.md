@@ -1,6 +1,6 @@
 # Marmelade
 
-One-page website for the Marmelade studio: map with parking, the 2nd floor plan, photos of the hall and the base, and the price list for services and studio rental with a price calculator.
+One-page website for the Marmelade studio: map with parking and the address (U Vozovny 576, Praha 10, linked to the pin at 50.07496038519551, 14.530060127514988 on Google Maps), the 2nd floor plan, photos of the hall and the base, and the price list for services and studio rental with a price calculator.
 
 Source: Sami's InDesign design (PDF, 1920 × 8000 px).
 
@@ -25,6 +25,6 @@ and open http://localhost:8000.
 ## Open questions
 
 - The Unit column in the price list is empty. Add units, or remove the column?
-- Contact: the page has the email and Instagram. Add the address or a phone number?
+- Contact: the page has the email, Instagram and address. Add a phone number?
 - Vabedo licence for web use.
 - Hosting and domain.
