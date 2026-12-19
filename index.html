@@ -71,13 +71,14 @@
   .contact a:hover, .location a:hover { color: var(--pink-soft); }
   .contact a:focus-visible, .location a:focus-visible { outline: 3px solid var(--pink); outline-offset: 0.25em; }
 
-  /* Location: a caption under the map, the address (a link to the pin) on the left, the coordinates on the right */
+  /* Location: a caption under the map, the address (a link to the pin) on the left, the coordinates on the right.
+     The bottom margin doubles the gap to the floor plan, so the address reads with the map. */
   .location {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.4em 1.5em;
-    margin-top: clamp(12px, 1.6vw, 30px);
+    margin: clamp(12px, 1.6vw, 30px) 0 var(--gap);
     font-size: var(--fs-list);
     line-height: 1.1;
     text-transform: uppercase;
