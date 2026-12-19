@@ -63,13 +63,26 @@
     line-height: 1.1;
     text-transform: uppercase;
   }
-  .contact a {
+  .contact a, .location a {
     color: var(--pink);
     text-decoration: none;
     border-radius: 0.2em;
   }
-  .contact a:hover { color: var(--pink-soft); }
-  .contact a:focus-visible { outline: 3px solid var(--pink); outline-offset: 0.25em; }
+  .contact a:hover, .location a:hover { color: var(--pink-soft); }
+  .contact a:focus-visible, .location a:focus-visible { outline: 3px solid var(--pink); outline-offset: 0.25em; }
+
+  /* Location: a caption under the map, the address (a link to the pin) on the left, the coordinates on the right */
+  .location {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4em 1.5em;
+    margin-top: clamp(12px, 1.6vw, 30px);
+    font-size: var(--fs-list);
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+  .nowrap { white-space: nowrap; }
 
   .panels { display: grid; gap: var(--gap); }
   .panels figure { margin: 0; }
@@ -230,6 +243,10 @@
     <div class="panels">
       <figure>
         <img src="img/mapa-2400.webp" srcset="img/mapa-1200.webp 1200w, img/mapa-2400.webp 2400w" sizes="(max-width: 700px) calc(100vw - 32px), min(1563px, 82vw)" width="2400" height="1574" decoding="async" alt="Aerial map of the area at U Vozovny street. The studio building is marked in pink, the parking area across the street in blue.">
+        <figcaption class="location">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=50.07496038519551%2C14.530060127514988" target="_blank" rel="noopener">U Vozovny 576, <span class="nowrap">108 00</span> <span class="nowrap">Praha 10</span>, Czechia</a>
+          <span>GPS 50.07496, 14.53006</span>
+        </figcaption>
       </figure>
       <figure>
         <img src="img/pudorys-2400.webp" srcset="img/pudorys-1200.webp 1200w, img/pudorys-2400.webp 2400w" sizes="(max-width: 700px) calc(100vw - 32px), min(1563px, 82vw)" width="2400" height="1574" loading="lazy" decoding="async" alt="2nd floor plan. Studio hall of 331 m² with a 4 m ceiling. Next to it the base with kitchen, makeup, costume and toilets (3 cubicles, 2 urinals), a lift with 80 cm doors and a 100 × 200 × 200 cm cabin, and the staircase.">
